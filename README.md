@@ -12,9 +12,12 @@ This repository contains my personal dotfiles and settings for Windows Terminal 
 
 Here are some screenshots:
 
-![pic1](pictures/pic1-new.png)
-![pic2](pictures/pic2-new.png)
-![pic3](pictures/pic3-new.png)
+![pic1](pictures/rice1.png)
+![pic2](pictures/rice2.png)
+![pic3](pictures/rice3.png)
+![pic4](pictures/rice7.png)
+
+check the **[Picture](pictures)** to see more!
 
 ## Features
 
@@ -23,95 +26,30 @@ Here are some screenshots:
 - Startup actions and profile settings
 - Easy-to-edit and extend configuration files
 - Configuration support for:
-  - [Komorebi](https://github.com/LGUG2Z/komorebi): Tiling window manager for Windows
-  - [YASB](https://github.com/sxyazi/yasb): Custom status bar for Windows
-  - [yazi](https://github.com/sxyazi/yazi): Blazing fast terminal file manager
-  - [superfile](https://github.com/sxyazi/superfile): Lightweight file explorer
-  - [fastfetch](https://github.com/fastfetch-cli/fastfetch): Neofetch-like system info tool
+  - [Komorebi](https://github.com/LGUG2Z/komorebi): Tiling window manager for Windows (komorebic 0.1.41)
+  - [YASB](https://github.com/sxyazi/yasb): Custom status bar for Windows (version 1.8.7)
+  - [yazi](https://github.com/sxyazi/yazi): Blazing fast terminal file manager (Yazi 26.5.6)
+  - [superfile](https://github.com/sxyazi/superfile): Lightweight file explorer (superfile version v1.6.0)
+  - [fastfetch](https://github.com/fastfetch-cli/fastfetch): Neofetch-like system info tool (fastfetch 2.64.2 (x86_64))
+  - [anifetch](https://github.com/Notenlish/anifetch): Animated system fetch connected to fastfetch (Anifetch 1.0.5)
   - [winfetch](https://github.com/kiedtl/winfetch): Windows system info fetcher
   - [lazygit](https://github.com/jesseduffine/lazygit): Git terminal
-  - [Neovim](https://github.com/neovim/neovim): Terminal text editor
-
-## Getting Started
-
-### Prerequisites
-
-- Windows 10/11
-- [Windows Terminal](https://github.com/microsoft/terminal)
-- [Komorebi](https://github.com/LGUG2Z/komorebi)
-- [YASB](https://github.com/sxyazi/yasb)
-- [yazi](https://github.com/sxyazi/yazi)
-- [superfile](https://github.com/sxyazi/superfile)
-- [fastfetch](https://github.com/fastfetch-cli/fastfetch)
-- [winfetch](https://github.com/kiedtl/winfetch)
-- [lazygit](https://github.com/jesseduffine/lazygit)
-- [Neovim](https://github.com/neovim/neovim)
-
-> Follow the respective installation guides for each tool linked above.
-
-### Installation
-
-1. Clone this repository:
-   ```sh
-   git clone https://github.com/mejares-jamesmichael/windowsDotfiles.git
-   ```
-2. Locate the configuration directories for each application:
-   - **Windows Terminal:**  
-     `%LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState`
-   - **GlazeWM:**  
-     `%USERPROFILE%\.glzr\.glazewm`
-   - **Zebar:**  
-     `%USERPROFILE%\.glzr\.zebar`
-   - **yazi:**  
-     `%USERPROFILE%\.config\yazi`
-   - **superfile:**  
-     `%USERPROFILE%\.config\superfile`
-   - **fastfetch/winfetch:**  
-     Usually run from command line; configs may be stored in user profile or specific folders.
-
-3. Replace or merge the configuration files in this repo with your local settings for each tool.
-
-4. Restart the applications to apply changes.
+  - [Neovim](https://github.com/neovim/neovim): Terminal text editor (NVIM v0.12.3)
+  - [psmux](https://github.com/psmux/psmux): Terminal multiplexer, good tmux windows port! (psmux 3.3.1)
+  - [television](https://github.com/alexpasmantier/television): A very fast, portable and hackable fuzzy finder (television 0.15.9)
+  - [tarts](https://github.com/oiwn/tarts): Screen savers and visual effects for your terminal! (tarts 0.1.25)
+  - [spotfy_player](https://github.com/aome510/spotify-player): A Spotify player in the terminal with full feature parity (spotify_player 0.22.1)
+  - [LazyVim](https://github.com/LazyVim/LazyVim): Neovim config for the lazy
 
 ### Customization
 
 Feel free to edit any configuration file to suit your preferences:
+
 - Change color schemes, font size, or profile settings
 - Add custom key bindings or shortcuts
 - Adjust window manager layouts and status bar modules (GlazeWM, Zebar)
 - Tweak file manager and explorer options (yazi, superfile)
 - Edit system info display settings (fastfetch, winfetch)
-
-## Repository Structure
-
-```text
-windowsDotfiles/
-├── Windows Terminal      # Windows Terminal configuration
-├── glazewm/              # GlazeWM configuration files
-├── zebar/                # Zebar configuration files
-├── yazi/                 # yazi file manager configs
-├── superfile/            # superfile explorer configs
-├── fastfetch/            # fastfetch configs
-├── winfetch/             # winfetch configs
-├── pictures/             # Screenshots and images for README
-├── powershell/           # powershell profile config
-└── README.md             # Project documentation
-```
-
-## FAQ
-
-**Q: What does this repository configure?**  
-A: Windows Terminal, plus configs for GlazeWM, Zebar, yazi, superfile, fastfetch, and winfetch.
-
-**Q: How do I revert changes?**  
-A: Restore your original configuration files from a backup or reset settings in the respective app.
-
-**Q: Can I use only some configs?**  
-A: Yes, you can pick and choose which application's configs to use.
-
-## Contributing
-
-Pull requests and suggestions are welcome! Please open an issue or PR if you have improvements or ideas.
 
 ## License
 
