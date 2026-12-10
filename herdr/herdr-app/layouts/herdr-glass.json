@@ -1,0 +1,237 @@
+{
+  "id": "root",
+  "cloned_from": {
+    "name": "main",
+    "version": "0.1.18"
+  },
+  "type": "row",
+  "preview": "layouts/herdr-glass.svg",
+  "titlebar": "none",
+  "traffic_lights": [
+    24,
+    26
+  ],
+  "theme": "catppuccin-mocha",
+  "colors": {
+    "canvas": "#00000000",
+    "chrome": "#00000000",
+    "background": "#1e1e2e00",
+    "surface": "#1e1e2e00",
+    "raised": "#31324466",
+    "hover": "#31324480",
+    "selected": "#45475a99",
+    "border": "#45475a80",
+    "popover": "#181825ee"
+  },
+  "font_size": 14,
+  "font_weight": 400,
+  "terminal_line_height": 1.12,
+  "background": "canvas",
+  "window_blur": true,
+  "terminal_padding": [
+    14,
+    16
+  ],
+  "terminal_opacity": 0,
+  "padding": 10,
+  "gap": 10,
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "size": {
+        "px": 250
+      },
+      "min": 44,
+      "max": 480,
+      "background": "#18182540",
+      "border": {
+        "width": 1,
+        "color": "border"
+      },
+      "radius": 16,
+      "shadow": "lg",
+      "resizable": false,
+      "children": [
+        {
+          "id": "brand",
+          "type": "block",
+          "size": {
+            "px": 46
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "herdr-glass-chrome"
+          }
+        },
+        {
+          "id": "sidebar-lists",
+          "type": "column",
+          "children": [
+            {
+              "id": "spaces",
+              "type": "block",
+              "size": {
+                "weight": 1
+              },
+              "min": 90,
+              "content": {
+                "mod": "herdr-glass-spaces"
+              }
+            },
+            {
+              "id": "agents",
+              "type": "block",
+              "size": {
+                "weight": 1
+              },
+              "min": 90,
+              "content": {
+                "mod": "herdr-glass-agents"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sidebar-footer",
+          "type": "block",
+          "size": {
+            "px": 97
+          },
+          "content": {
+            "mod": "herdr-glass-chrome",
+            "props": {
+              "footer": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "resizable": false,
+      "gap": 10,
+      "children": [
+        {
+          "id": "tabs",
+          "type": "row",
+          "size": {
+            "px": 42
+          },
+          "background": "#18182540",
+          "border": {
+            "width": 1,
+            "color": "border"
+          },
+          "radius": 16,
+          "shadow": "md",
+          "resizable": false,
+          "children": [
+            {
+              "id": "tab-strip",
+              "type": "block",
+              "window_drag": true,
+              "content": {
+                "mod": "herdr-glass-tabs"
+              }
+            }
+          ]
+        },
+        {
+          "id": "work-body",
+          "type": "row",
+          "gap": 10,
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "gap": 10,
+                  "radius": 16,
+                  "background": "#1e1e2e40",
+                  "lone": true,
+                  "border": {
+                    "width": 1,
+                    "color": "border"
+                  },
+                  "focus": {
+                    "width": 1,
+                    "color": "#89b4fa80"
+                  },
+                  "header": {
+                    "content": {
+                      "mod": "herdr-glass-pane"
+                    },
+                    "height": 30,
+                    "position": "top",
+                    "reveal": "always"
+                  }
+                }
+              }
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "hidden": true,
+              "size": {
+                "px": 340
+              },
+              "min": 280,
+              "max": 900,
+              "background": "#18182540",
+              "border": {
+                "width": 1,
+                "color": "border"
+              },
+              "radius": 16,
+              "shadow": "lg",
+              "children": [
+                {
+                  "id": "panel-body",
+                  "type": "stack",
+                  "active": "files",
+                  "children": [
+                    {
+                      "id": "files",
+                      "type": "block",
+                      "content": {
+                        "mod": "files"
+                      }
+                    },
+                    {
+                      "id": "changes",
+                      "type": "block",
+                      "content": {
+                        "mod": "changes"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "type": "block",
+          "size": {
+            "px": 30
+          },
+          "background": "#18182540",
+          "border": {
+            "width": 1,
+            "color": "border"
+          },
+          "radius": 12,
+          "content": {
+            "mod": "herdr-glass-status"
+          }
+        }
+      ]
+    }
+  ],
+  "toast": "herdr-glass-toast"
+}

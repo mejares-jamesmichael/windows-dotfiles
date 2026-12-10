@@ -1,0 +1,19 @@
+onboarding = false
+[update]
+channel = "preview"
+
+[theme]
+name = "terminal"
+auto_switch = false
+
+[ui.toast]
+delivery = "terminal"
+
+[ui]
+show_agent_labels_on_pane_borders = true
+
+status_indicators = "symbols"
+[terminal]
+default_shell = "C:/Users/Arkray/scoop/apps/pwsh/current/pwsh.exe"
+shell_mode = "auto"
+new_cwd = "follow"

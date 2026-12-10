@@ -1,0 +1,346 @@
+{
+  "active": "sp84b7c977dd5b5d8c102f596bd44a60ca",
+  "spaces": {
+    "sp84b7c977dd5b5d8c102f596bd44a60ca": "tb92db1659676612fd5b2fe7f04b1656f2",
+    "sp8e61962ee04699108b282a2ead9abdd2": "tb3fb7c3628e09ecad9a8ba97fc3cee2b1"
+  },
+  "tabs": {
+    "tb3fb7c3628e09ecad9a8ba97fc3cee2b1": {
+      "focused": "pbff3f39820014e025fb5d35491c292fc",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb889ac2250269cf23e0970e9d97fc318a": {
+      "focused": "pf0f371ddd9a3ef363eb1bbd6238c9e17",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb92db1659676612fd5b2fe7f04b1656f2": {
+      "focused": "p1a648cde08efcde2b1106b71da79ac8e",
+      "before": [
+        "pfd0dbd391ae468f409b1f09f831d37eb",
+        "pd752e1366db43fb9ef6fd7ff12cef360"
+      ],
+      "zoomed": null,
+      "settled": null
+    },
+    "tbf485cb163dabbe18233a61c1aafd2681": {
+      "focused": "p63726345b65fa047cc835d92919e547d",
+      "before": [
+        "p63e52d290dd6018fccd5af904d24885d",
+        "pda06693fdf8ba4fbc8bd3fbc3af58941"
+      ],
+      "zoomed": null,
+      "settled": null
+    }
+  },
+  "recent": [],
+  "attention": {
+    "t1": {
+      "word": null,
+      "seen": true
+    },
+    "t10": {
+      "word": null,
+      "seen": true
+    },
+    "t11": {
+      "word": null,
+      "seen": true
+    },
+    "t12": {
+      "word": null,
+      "seen": true
+    },
+    "t13": {
+      "word": null,
+      "seen": true
+    },
+    "t14": {
+      "word": "error",
+      "seen": true
+    },
+    "t15": {
+      "word": null,
+      "seen": true
+    },
+    "t16": {
+      "word": null,
+      "seen": true
+    },
+    "t17": {
+      "word": null,
+      "seen": true
+    },
+    "t18": {
+      "word": "idle",
+      "seen": true
+    },
+    "t19": {
+      "word": null,
+      "seen": true
+    },
+    "t1b": {
+      "word": "idle",
+      "seen": true
+    },
+    "t1c": {
+      "word": null,
+      "seen": true
+    },
+    "t1d": {
+      "word": null,
+      "seen": true
+    },
+    "t1f": {
+      "word": null,
+      "seen": true
+    },
+    "t1g": {
+      "word": "idle",
+      "seen": true
+    },
+    "t1h": {
+      "word": null,
+      "seen": true
+    },
+    "t1j": {
+      "word": null,
+      "seen": true
+    },
+    "t1k": {
+      "word": null,
+      "seen": true
+    },
+    "t1m": {
+      "word": null,
+      "seen": true
+    },
+    "t1n": {
+      "word": null,
+      "seen": true
+    },
+    "t1p": {
+      "word": null,
+      "seen": true
+    },
+    "t1q": {
+      "word": null,
+      "seen": true
+    },
+    "t1r": {
+      "word": null,
+      "seen": true
+    },
+    "t1s": {
+      "word": null,
+      "seen": true
+    },
+    "t1t": {
+      "word": null,
+      "seen": true
+    },
+    "t1v": {
+      "word": null,
+      "seen": true
+    },
+    "t1w": {
+      "word": null,
+      "seen": true
+    },
+    "t1x": {
+      "word": null,
+      "seen": true
+    },
+    "t1y": {
+      "word": "working",
+      "seen": true
+    },
+    "t1z": {
+      "word": null,
+      "seen": true
+    },
+    "t2": {
+      "word": null,
+      "seen": true
+    },
+    "t20": {
+      "word": null,
+      "seen": true
+    },
+    "t21": {
+      "word": null,
+      "seen": true
+    },
+    "t22": {
+      "word": null,
+      "seen": true
+    },
+    "t23": {
+      "word": null,
+      "seen": true
+    },
+    "t24": {
+      "word": null,
+      "seen": true
+    },
+    "t25": {
+      "word": null,
+      "seen": true
+    },
+    "t26": {
+      "word": null,
+      "seen": true
+    },
+    "t27": {
+      "word": null,
+      "seen": true
+    },
+    "t28": {
+      "word": null,
+      "seen": true
+    },
+    "t29": {
+      "word": null,
+      "seen": true
+    },
+    "t2b": {
+      "word": null,
+      "seen": true
+    },
+    "t2c": {
+      "word": null,
+      "seen": true
+    },
+    "t2d": {
+      "word": null,
+      "seen": true
+    },
+    "t2f": {
+      "word": null,
+      "seen": true
+    },
+    "t2g": {
+      "word": null,
+      "seen": true
+    },
+    "t2h": {
+      "word": null,
+      "seen": true
+    },
+    "t2j": {
+      "word": null,
+      "seen": true
+    },
+    "t2k": {
+      "word": null,
+      "seen": true
+    },
+    "t2m": {
+      "word": null,
+      "seen": true
+    },
+    "t2n": {
+      "word": null,
+      "seen": true
+    },
+    "t2p": {
+      "word": null,
+      "seen": true
+    },
+    "t2q": {
+      "word": null,
+      "seen": true
+    },
+    "t2r": {
+      "word": null,
+      "seen": true
+    },
+    "t2s": {
+      "word": null,
+      "seen": true
+    },
+    "t2t": {
+      "word": null,
+      "seen": true
+    },
+    "t2v": {
+      "word": null,
+      "seen": true
+    },
+    "t2w": {
+      "word": null,
+      "seen": true
+    },
+    "t2x": {
+      "word": "idle",
+      "seen": true
+    },
+    "t2y": {
+      "word": null,
+      "seen": true
+    },
+    "t2z": {
+      "word": "idle",
+      "seen": true
+    },
+    "t3": {
+      "word": null,
+      "seen": true
+    },
+    "t30": {
+      "word": null,
+      "seen": true
+    },
+    "t31": {
+      "word": null,
+      "seen": true
+    },
+    "t32": {
+      "word": null,
+      "seen": true
+    },
+    "t33": {
+      "word": null,
+      "seen": true
+    },
+    "t34": {
+      "word": null,
+      "seen": true
+    },
+    "t35": {
+      "word": null,
+      "seen": true
+    },
+    "t36": {
+      "word": null,
+      "seen": true
+    },
+    "t4": {
+      "word": null,
+      "seen": true
+    },
+    "t5": {
+      "word": null,
+      "seen": true
+    },
+    "t6": {
+      "word": null,
+      "seen": true
+    },
+    "t7": {
+      "word": "idle",
+      "seen": true
+    },
+    "t8": {
+      "word": null,
+      "seen": true
+    },
+    "t9": {
+      "word": null,
+      "seen": true
+    }
+  }
+}

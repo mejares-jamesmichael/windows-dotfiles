@@ -1,0 +1,184 @@
+[
+  {
+    "plugin_id": "herdr-web-browser",
+    "name": "herdr-web-browser",
+    "version": "1.6.1",
+    "min_herdr_version": "0.9.0",
+    "description": "A web browser beside your coding agent: previews, page debugging (console, network) and screenshots for agents; ctrl-click localhost links to open them here.",
+    "manifest_path": "\\\\?\\C:\\Users\\Arkray\\AppData\\Roaming\\herdr\\plugins\\github-installations\\herdr-web-browser-c3ad05caf350\\13972-0\\checkout\\herdr-plugin.toml",
+    "plugin_root": "C:\\Users\\Arkray\\AppData\\Roaming\\herdr\\plugins\\github-installations\\herdr-web-browser-c3ad05caf350\\13972-0\\checkout",
+    "enabled": true,
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "build": [
+      {
+        "command": [
+          "cargo",
+          "build",
+          "--release"
+        ]
+      }
+    ],
+    "startup": [
+      {
+        "command": [
+          "./target/release/herdr-web-browser",
+          "startup"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "install-agents",
+        "title": "Browser: set up agents",
+        "description": "Teach Claude Code, Codex, OpenCode and Pi to use this browser for web previews, in every project.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "install-agents"
+        ]
+      },
+      {
+        "id": "install-browser",
+        "title": "Browser: download Chrome for Testing",
+        "description": "Give the browser its own Chrome so it never takes over your Chrome app.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "install-browser"
+        ]
+      },
+      {
+        "id": "install-cli",
+        "title": "Browser: install CLI",
+        "description": "Put herdr-web-browser in ~/.local/bin so agents can call it.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "install-cli"
+        ]
+      },
+      {
+        "id": "open",
+        "title": "Browser: open",
+        "description": "Start the browser and open its status pane.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "start",
+          "--pane"
+        ]
+      },
+      {
+        "id": "open-link",
+        "title": "Browser: open clicked link",
+        "description": "Open a ctrl-clicked link in the browser beside this pane.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "open-link"
+        ]
+      },
+      {
+        "id": "send-page",
+        "title": "Browser: send page to agent",
+        "description": "Send the current tab's text to an agent.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "send",
+          "page"
+        ]
+      },
+      {
+        "id": "send-screenshot",
+        "title": "Browser: send screenshot to agent",
+        "description": "Screenshot the current tab and send its file path to an agent.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "send",
+          "screenshot"
+        ]
+      },
+      {
+        "id": "send-selection",
+        "title": "Browser: send selection to agent",
+        "description": "Send the selected text in the current tab to an agent.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "send",
+          "selection"
+        ]
+      },
+      {
+        "id": "stop",
+        "title": "Browser: stop",
+        "description": "Close the browser.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "stop"
+        ]
+      },
+      {
+        "id": "toggle-mode",
+        "title": "Browser: toggle headed/headless",
+        "description": "Relaunch the browser in the other mode, keeping tabs.",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "mode"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "on": "pane.closed",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "on-pane-closed"
+        ]
+      },
+      {
+        "on": "pane.moved",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "on-pane-moved"
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "id": "browser",
+        "title": "Browser",
+        "placement": "split",
+        "command": [
+          "./target/release/herdr-web-browser",
+          "pane"
+        ]
+      },
+      {
+        "id": "picker",
+        "title": "Send to agent",
+        "placement": "popup",
+        "width": "70%",
+        "height": 14,
+        "command": [
+          "./target/release/herdr-web-browser",
+          "picker"
+        ]
+      }
+    ],
+    "link_handlers": [
+      {
+        "id": "local-dev-server",
+        "title": "Open in herdr-web-browser",
+        "pattern": "^https?://(localhost|127\\.0\\.0\\.1|0\\.0\\.0\\.0|\\[::1\\]|[a-z0-9-]+\\.localhost|192\\.168\\.[0-9]+\\.[0-9]+|10\\.[0-9]+\\.[0-9]+\\.[0-9]+)(:[0-9]+)?([/?#].*)?$",
+        "action": "open-link"
+      }
+    ],
+    "source": {
+      "kind": "github",
+      "owner": "MattJColes",
+      "repo": "herdr-web-browser",
+      "resolved_commit": "e7d99c6a8f85a686e25eb7cead7a17bf754e81d5",
+      "managed_path": "C:\\Users\\Arkray\\AppData\\Roaming\\herdr\\plugins\\github-installations\\herdr-web-browser-c3ad05caf350\\13972-0\\checkout",
+      "installed_unix_ms": 1796180048144
+    }
+  }
+]
