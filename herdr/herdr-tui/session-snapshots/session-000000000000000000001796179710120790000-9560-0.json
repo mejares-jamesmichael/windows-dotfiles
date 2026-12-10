@@ -1,0 +1,126 @@
+{
+  "version": 3,
+  "workspaces": [
+    {
+      "id": "wA",
+      "custom_name": null,
+      "identity_cwd": "C:\\Users\\Arkray\\arkray-project\\ga-worktree\\feature\\504\\",
+      "public_pane_numbers": {
+        "6": 17,
+        "7": 13,
+        "9": 20,
+        "1": 1,
+        "3": 18,
+        "4": 6
+      },
+      "next_public_pane_number": 23,
+      "public_tab_numbers": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "next_public_tab_number": 7,
+      "tabs": [
+        {
+          "custom_name": "ga-dev",
+          "layout": {
+            "Pane": 1
+          },
+          "panes": {
+            "1": {
+              "cwd": "C:\\Users\\Arkray\\arkray-project\\ga-worktree\\feature\\504\\"
+            }
+          },
+          "zoomed": false,
+          "focused": 1,
+          "root_pane": 1
+        },
+        {
+          "custom_name": "agent",
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.46996465,
+              "first": {
+                "Pane": 9
+              },
+              "second": {
+                "Pane": 3
+              }
+            }
+          },
+          "panes": {
+            "3": {
+              "cwd": "C:\\Users\\Arkray\\arkray-project\\ga-worktree\\feature\\504\\",
+              "agent_session": {
+                "source": "herdr:opencode",
+                "agent": "opencode",
+                "kind": "id",
+                "value": "ses_dcf38ea7cffe4ag58YaCcs63Nk"
+              }
+            },
+            "9": {
+              "cwd": "C:\\Users\\Arkray\\",
+              "agent_session": {
+                "source": "herdr:antigravity_cli",
+                "agent": "agy",
+                "kind": "id",
+                "value": "fb47821e-069d-4c3a-983a-6c0600de39fa"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 9,
+          "root_pane": 9
+        },
+        {
+          "custom_name": "git version control",
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.54774916,
+              "first": {
+                "Pane": 4
+              },
+              "second": {
+                "Pane": 6
+              }
+            }
+          },
+          "panes": {
+            "4": {
+              "cwd": "C:\\Users\\Arkray\\arkray-project\\ga-dev\\"
+            },
+            "6": {
+              "cwd": "C:\\Users\\Arkray\\arkray-project\\ga-dev\\"
+            }
+          },
+          "zoomed": false,
+          "focused": 4,
+          "root_pane": 4
+        },
+        {
+          "custom_name": "shell",
+          "layout": {
+            "Pane": 7
+          },
+          "panes": {
+            "7": {
+              "cwd": "C:\\Users\\Arkray\\"
+            }
+          },
+          "zoomed": false,
+          "focused": 7,
+          "root_pane": 7
+        }
+      ],
+      "active_tab": 0
+    }
+  ],
+  "active": 0,
+  "selected": 0,
+  "sidebar_width": null,
+  "sidebar_section_split": null,
+  "collapsed_space_keys": []
+}
