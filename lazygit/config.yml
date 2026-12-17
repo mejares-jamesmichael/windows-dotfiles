@@ -1,0 +1,19 @@
+gui:
+  commitGraphStyle: classic
+
+git:
+  diffRenderers:
+    - command: delta --{{colorScheme}} --paging=never
+
+customCommands:
+  - key: 'D'
+    context: 'files'
+    description: 'Open working tree in diffnav'
+    command: 'git diff | diffnav'
+    output: terminal
+  - key: 'D'
+    context: 'commits'
+    description: 'Inspect commit in diffnav'
+    command: 'git show {{.SelectedLocalCommit.Hash}} | diffnav'
+    output: terminal
+
