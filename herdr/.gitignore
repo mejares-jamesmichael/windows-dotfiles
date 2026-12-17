@@ -1,0 +1,10 @@
+# Runtime state and generated files - not part of the dotfiles backup
+herdr-app/data/
+herdr-app/installed.json
+herdr-app/view.json
+herdr-app/window.json
+herdr-app/seen.json
+herdr-app/layouts/.state/
+herdr-app/mods/*/gpui-kit.d.ts
+herdr-app/mods/*/jsconfig.json
+herdr-tui/session-snapshots/
