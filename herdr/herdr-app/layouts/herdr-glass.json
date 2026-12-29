@@ -4,6 +4,7 @@
     "name": "main",
     "version": "0.1.18"
   },
+  "terminal_menu": "herdr-glass-menu",
   "type": "row",
   "preview": "layouts/herdr-glass.svg",
   "titlebar": "none",
